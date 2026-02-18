@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anugrah.Dev | Ultimate Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #00f2ff;
+            --bg: #080808;
+            --card: rgba(255, 255, 255, 0.03);
+            --whatsapp: #25d366;
+            --gold: #ffd700;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background: var(--bg); color: #fff; line-height: 1.6; }
+
+        .wrapper { max-width: 500px; margin: 0 auto; padding: 40px 20px; }
+
+        header { text-align: center; margin-bottom: 40px; }
+        .avatar { 
+            width: 110px; height: 110px; border-radius: 50%; 
+            border: 2px solid var(--primary); padding: 5px;
+            box-shadow: 0 0 20px rgba(0, 242, 255, 0.3);
+        }
+        header h1 { font-size: 26px; margin-top: 15px; letter-spacing: 2px; }
+        header p { font-size: 13px; color: var(--primary); opacity: 0.8; }
+
+        .section-title {
+            font-size: 11px; text-transform: uppercase; letter-spacing: 3px;
+            color: #555; margin: 30px 0 15px 10px; font-weight: bold;
+            display: flex; align-items: center;
+        }
+        .section-title::after { content: ""; flex: 1; height: 1px; background: #222; margin-left: 15px; }
+
+        .link-item {
+            background: var(--card);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 18px; border-radius: 15px;
+            text-decoration: none; color: #fff;
+            display: flex; align-items: center;
+            margin-bottom: 12px; transition: 0.3s;
+        }
+        .link-item:hover {
+            background: rgba(0, 242, 255, 0.08);
+            border-color: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .link-item.featured { border: 1px solid var(--whatsapp); background: rgba(37, 211, 102, 0.05); }
+        .link-item.featured i { color: var(--whatsapp); }
+
+        .link-item.portfolio-btn { border: 1px solid var(--gold); background: rgba(255, 215, 0, 0.05); }
+        .link-item.portfolio-btn i { color: var(--gold); }
+
+        .link-item.ngl-btn { border: 1px solid #ff0080; background: rgba(255, 0, 128, 0.05); }
+        .link-item.ngl-btn i { color: #ff0080; }
+
+        .link-item i { font-size: 22px; margin-right: 18px; color: var(--primary); width: 30px; text-align: center; }
+        .link-item .info h3 { font-size: 15px; font-weight: 600; }
+        .link-item .info p { font-size: 11px; color: #888; }
+
+        footer { text-align: center; margin-top: 50px; font-size: 11px; color: #333; }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <header>
+            <img src="https://ui-avatars.com/api/?name=Anugrah&background=000&color=00f2ff&size=128" alt="Profile" class="avatar">
+            <h1>ANUGRAH.DEV</h1>
+            <p>Fullstack Engineer & Web Developer</p>
+        </header>
+
+        <div class="section-title">Join My Community</div>
+        <a href="https://whatsapp.com/channel/0029VbCMo0o84Om6IIUSMp0R" class="link-item featured" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <div class="info">
+                <h3>Saluran WhatsApp Bos</h3>
+                <p>Update harian & tips development terbaru</p>
+            </div>
+        </a>
+
+        <div class="section-title">Showcase</div>
+        <a href="https://anugerahlouisapriliano-dev.github.io/anugrah/" class="link-item portfolio-btn" target="_blank">
+            <i class="fas fa-briefcase"></i>
+            <div class="info">
+                <h3>My Official Portfolio</h3>
+                <p>Lihat hasil kerja & pengalaman proyek Bos</p>
+            </div>
+        </a>
+
+        <a href="https://anugerahlouisapriliano-dev.github.io/Kumpulan-website-anugrah/" class="link-item" target="_blank">
+            <i class="fas fa-layer-group"></i>
+            <div class="info">
+                <h3>Kumpulan Website Anugrah</h3>
+                <p>Daftar ekosistem web yang sudah live</p>
+            </div>
+        </a>
+
+        <div class="section-title">Hire Me</div>
+        <a href="https://wa.me/6281356653098?text=Halo+Bos+Anugrah,+saya+mau+order+website" class="link-item">
+            <i class="fas fa-laptop-code"></i>
+            <div class="info">
+                <h3>Order Jasa Website</h3>
+                <p>Custom Development & Premium Design</p>
+            </div>
+        </a>
+
+        <div class="section-title">Connect & Ask</div>
+        <a href="https://x.com/anugerahlo9965" class="link-item" target="_blank">
+            <i class="fab fa-x-twitter"></i>
+            <div class="info">
+                <h3>Akun X (Twitter)</h3>
+                <p>Ikuti pemikiran & update Bos di X</p>
+            </div>
+        </a>
+
+        <a href="https://ngl.link/leonardo81376" class="link-item ngl-btn" target="_blank">
+            <i class="fas fa-envelope-open-text"></i>
+            <div class="info">
+                <h3>Send Anonymous Message</h3>
+                <p>Tanya apa saja secara anonim lewat NGL</p>
+            </div>
+        </a>
+
+        <div class="section-title">Social Media</div>
+        <a href="https://www.instagram.com/anugerahlouis/" class="link-item" target="_blank">
+            <i class="fab fa-instagram"></i>
+            <div class="info">
+                <h3>Instagram Official</h3>
+                <p>@anugerahlouis - Tech life & updates</p>
+            </div>
+        </a>
+
+        <a href="https://github.com/AnugerahLouisApriliano-Dev" class="link-item" target="_blank">
+            <i class="fab fa-github"></i>
+            <div class="info">
+                <h3>GitHub Repositories</h3>
+                <p>Kumpulan source code & tools Bos</p>
+            </div>
+        </a>
+
+        <footer>
+            <p>&copy; 2026 ANUGRAH.DEV - ALL RIGHTS RESERVED</p>
+        </footer>
+    </div>
+
+</body>
+</html>
